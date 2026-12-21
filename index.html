@@ -38,7 +38,7 @@ chat = client.chats.create(
 )
 # the chat object keeps the conversation history for you
 response = chat.send_message("Explain what an AI agent is in 2 sentences.")
-print(response.text)</pre></div><div class="call " data-r=""><span>Same shape as the OpenAI version: a client, a model and a system instruction. The <b>chat</b> object keeps the history for you.</span></div></div><div class="media"><figure class="fig cut wiggle" data-r="zoom"><img src="img/d1d1d02c.webp" alt="" loading="lazy"></figure></div></div></div></section><section data-n="17" class="slide how"><div class="dots-bg"></div><div class="wrap"><header class="sh"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span><h2 class="sp">What Will This Print?</h2><span class="num">17 / 57</span></header><div class="rc" data-xpid="c10-rc1" data-title="Ran the Gemini agent"><div class="code type" data-lang="py" data-r="left"><div class="hd"><i></i><i></i><i></i><b>gemini_agent.py</b></div><pre>from google import genai
+print(response.text)</pre></div></div><div class="media"><figure class="fig cut wiggle" data-r="zoom"><img src="img/d1d1d02c.webp" alt="" loading="lazy"></figure></div></div></div></section><section data-n="17" class="slide how"><div class="dots-bg"></div><div class="wrap"><header class="sh"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span><h2 class="sp">What Will This Print?</h2><span class="num">17 / 57</span></header><div class="rc" data-xpid="c10-rc1" data-title="Ran the Gemini agent"><div class="code type" data-lang="py" data-r="left"><div class="hd"><i></i><i></i><i></i><b>gemini_agent.py</b></div><pre>from google import genai
 client = genai.Client(api_key="YOUR_GEMINI_KEY")
 chat = client.chats.create(
     model="gemini-3.8-flash",
